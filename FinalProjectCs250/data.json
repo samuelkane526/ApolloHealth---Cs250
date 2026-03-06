@@ -1,0 +1,43 @@
+{
+  "doctor": [
+    {
+      "name": "Dr. Smith",
+      "user": "doc1",
+      "password": "123",
+      "extra": "Cardiology"
+    }
+  ],
+  "patient": [
+    {
+      "name": "John Doe",
+      "user": "user1",
+      "password": "123",
+      "extra": "None",
+      "appointment_history": [
+        {
+          "doctor": "Dr. Smith",
+          "date": "2026-03-10",
+          "reason": "Chest Pain"
+        }
+      ]
+    }
+  ],
+  "admin": {
+    "user": "admin",
+    "pass": "abc123"
+  },
+  "messages": [
+    {
+      "sender": "user1",
+      "receiver": "doc1",
+      "content": "Hello world!",
+      "deleted_by": []
+    },
+    {
+      "sender": "doc1",
+      "receiver": "user1",
+      "content": "suck my balls",
+      "deleted_by": []
+    }
+  ]
+}
