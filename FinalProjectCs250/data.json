@@ -2,22 +2,55 @@
   "doctor": [
     {
       "name": "Dr. Smith",
-      "user": "doc1",
+      "user": "ssmith",
       "password": "123",
-      "extra": "Cardiology"
+      "focus": "Checkup",
+      "appointment_history": []
+    },
+    {
+      "name": "Dr. Elena Rodriguez",
+      "user": "erod",
+      "password": "pass123",
+      "focus": "Checkup",
+      "appointment_history": []
+    },
+    {
+      "name": "Dr. James Wilson",
+      "user": "jwilson",
+      "password": "pass123",
+      "focus": "Surgery",
+      "appointment_history": []
     }
   ],
   "patient": [
     {
       "name": "John Doe",
       "user": "user1",
-      "password": "123",
-      "extra": "None",
+      "password": "abc",
+      "focus": "None",
       "appointment_history": [
         {
           "doctor": "Dr. Smith",
           "date": "2026-03-10",
-          "reason": "Chest Pain"
+          "reason": "Checkup"
+        },
+        {
+          "doctor": "Dr. James Wilson",
+          "date": "2026-05-06 11:30",
+          "reason": "Surgery"
+        }
+      ]
+    },
+    {
+      "name": "Sam Kane",
+      "user": "user2",
+      "password": "abc",
+      "focus": "N/A",
+      "appointment_history": [
+        {
+          "doctor": "Dr. Elena Rodriguez",
+          "date": "2026-06-12 14:00",
+          "reason": "Checkup"
         }
       ]
     }
@@ -28,16 +61,58 @@
   },
   "messages": [
     {
+      "id": "msg_001",
       "sender": "user1",
-      "receiver": "doc1",
-      "content": "Hello world!",
-      "deleted_by": []
+      "recipient": "jwilson",
+      "caption": "Surgery Question",
+      "body": "Hi, I have a question about my upcoming surgery fasting requirements.",
+      "timestamp": "2026-05-01 08:58",
+      "deleted_by": [],
+      "read_by": [
+        "user1",
+        "jwilson"
+      ]
     },
     {
-      "sender": "doc1",
-      "receiver": "user1",
-      "content": "suck my balls",
-      "deleted_by": []
+      "id": "msg_002",
+      "parent_id": "msg_001",
+      "sender": "jwilson",
+      "recipient": "user1",
+      "caption": "Re: Surgery Question",
+      "body": "Hello John, you should fast for at least 8 hours prior to the 11:30 appointment.",
+      "timestamp": "2026-05-01 09:05",
+      "deleted_by": [],
+      "read_by": [
+        "jwilson",
+        "user1"
+      ]
+    },
+    {
+      "id": "msg_003",
+      "sender": "admin",
+      "recipient": "user1",
+      "caption": "System Welcome",
+      "body": "Welcome to the new healthcare portal. Let us know if you need help.",
+      "timestamp": "2026-05-01 09:15",
+      "deleted_by": [],
+      "read_by": [
+        "user1"
+      ]
+    },
+    {
+      "id": "msg_004",
+      "sender": "jwilson",
+      "recipient": "user1",
+      "caption": "Old Records",
+      "body": "This is an old message that was moved to the trash.",
+      "timestamp": "2026-04-15 10:00",
+      "deleted_by": [
+        "user1"
+      ],
+      "read_by": [
+        "user1",
+        "jwilson"
+      ]
     }
   ]
 }
